@@ -1,0 +1,6 @@
+# Requirements for Phase I Todo Console Application
+# Python 3.13+ required
+
+# Required for enhanced CLI experience
+rich>=13.0.0  # For tables, colors, and styling
+colorama>=0.4.0  # For cross-platform colors
